@@ -1,2 +1,5 @@
 my_new_branch2、my_new_branch2、my_new_branch2、my_new_branch2、my_new_branch2、my_new_branch2、my_new_branch2、my_new_branch2、my_new_branch2、my_new_branch2。
 add my_new_branch2.txt
+
+modify my_new_branch2.txt
+修改 my_new_branch2.txt
